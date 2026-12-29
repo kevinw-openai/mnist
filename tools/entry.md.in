@@ -1,0 +1,19 @@
+# {entry}
+
+[All entries](../../README.md) · [Program]({program}) · [Frozen file](frozen.json) · [Test result](results/result.json)
+
+## Method
+
+Describe how this {bytes}-byte program reads one 28 × 28 digit and what changed from the previous version.
+
+## Reproduction
+
+List the runtime, dependencies and commands to build the file and check the predictions from this directory.
+
+## Results
+
+Report the number correct out of 10,000 and any invalid outputs. Link to the saved predictions, external results and benchmark issue when available.
+
+## Provenance and test-set use
+
+Credit the original authors and licenses. Document the training and validation split, the selection criterion and any use of test data, including by upstream models.

@@ -4,7 +4,8 @@ from pathlib import Path
 from time import monotonic
 from multiprocessing import get_context
 
-ROOT=Path(__file__).resolve().parent
+ROOT=Path(__file__).resolve().parents[1]
+RESULTS=ROOT/'results'
 DATA=ROOT/'data'
 META=json.loads((ROOT/'frozen.json').read_text())
 CHECKSUMS={
@@ -62,7 +63,7 @@ if __name__=='__main__':
     checked()
     if args.fetch_train:data('train-images-idx3-ubyte.gz')
     if args.audit:
-        pred=(ROOT/'digit.pred').read_bytes()
+        pred=(RESULTS/'digit.pred').read_bytes()
     else:
         for envkey in ['OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS']:os.environ[envkey]='1'
         images=data('t10k-images-idx3-ubyte.gz')[16:]
@@ -71,5 +72,5 @@ if __name__=='__main__':
         with get_context('spawn').Pool(args.workers,init) as pool:pred=b''.join(pool.map(predict,chunks))
         print('Inference time',round(monotonic()-start,2),'seconds')
     stats=check(pred)
-    if (ROOT/'result.json').exists() and stats!=json.loads((ROOT/'result.json').read_text())['test']:
+    if stats!=json.loads((RESULTS/'result.json').read_text())['test']:
         raise SystemExit('Results differ from the recorded run.')

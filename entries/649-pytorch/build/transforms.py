@@ -2,10 +2,10 @@
 from pathlib import Path
 from hashlib import sha256
 import gzip
-ROOT=Path(__file__).resolve().parent
+ROOT=Path(__file__).resolve().parents[1]
 WORK=ROOT/'work'
 WORK.mkdir(exist_ok=True)
-BASE=ROOT/'base'/'mnist694.py.gz'
+BASE=ROOT/'upstream'/'mnist694.py.gz'
 DIGEST='7854bebee91138b4c85676446fe06b018ea0a41c85eea76f53d0a9aba57b9253'
 assert sha256(BASE.read_bytes()).hexdigest()==DIGEST
 SOURCE=gzip.decompress(BASE.read_bytes())

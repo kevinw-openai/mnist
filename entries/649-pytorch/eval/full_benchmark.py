@@ -8,7 +8,7 @@ import sys
 import tempfile
 import urllib.request
 
-from verify import META, ROOT, checked, digest
+from verify import META, RESULTS, ROOT, checked, digest
 
 
 SCRIPT_HASHES = {
@@ -41,7 +41,7 @@ def score(labels, answers):
         p = (answers / name).read_bytes()
         if len(p) != count or len(y) != count or max(y) > 9:
             raise ValueError(f"Invalid labels or incomplete predictions for {name}")
-        if name == "test" and p != (ROOT / "digit.pred").read_bytes():
+        if name == "test" and p != (RESULTS / "digit.pred").read_bytes():
             raise ValueError("Test predictions differ from the frozen run")
         result[name] = dict(
             correct=sum(a == b for a, b in zip(p, y)),
@@ -79,7 +79,7 @@ if __name__ == "__main__":
     checked()
     with tempfile.TemporaryDirectory() as tmp:
         got = run(Path(tmp), args.workers)
-    saved = json.loads((ROOT / "all-results.json").read_text())
+    saved = json.loads((RESULTS / "all-results.json").read_text())
     for name, stats in got.items():
         n, d = stats["correct"], stats["total"]
         print(f"{name:<20} {n:>6}/{d:<6} {n/d:>8.3%}  invalid {stats['invalid']}")

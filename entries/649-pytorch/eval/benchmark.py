@@ -1,7 +1,7 @@
 """Reproduce the official bench runner locally with the frozen submission."""
 import os, subprocess, sys, tempfile, urllib.request
 from pathlib import Path
-from verify import ROOT, META, checked, data, check, digest
+from verify import ROOT, RESULTS, META, checked, data, check, digest
 
 if __name__=='__main__':
     checked()
@@ -21,5 +21,5 @@ if __name__=='__main__':
                        env=dict(os.environ, WORKERS='4'),check=True)
         pred=(d/'predictions'/'test').read_bytes()
         check(pred)
-        if pred!=(ROOT/'digit.pred').read_bytes():
+        if pred!=(RESULTS/'digit.pred').read_bytes():
             raise SystemExit('Predictions differ from the recorded result.')

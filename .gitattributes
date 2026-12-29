@@ -1,3 +1,6 @@
 * text=auto eol=lf
+# Keep entry programs byte-exact, including line endings and Jelly code pages.
+entries/*/*.py -text
+*.jelly binary
 *.gz binary
 *.pred binary
