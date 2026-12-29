@@ -1,0 +1,13 @@
+{
+  "program": "digit.py.gz",
+  "bytes": 649,
+  "sha256": "8bdefc34d584567e19d1c927888aed388850c01e65fce69faa51edd7cf8aa121",
+  "upstream": "immanuelstarlinger/mnist-694@4367acbb1de727dd578cd622eea849167195cd3e",
+  "upstream_bytes": 694,
+  "upstream_sha256": "7854bebee91138b4c85676446fe06b018ea0a41c85eea76f53d0a9aba57b9253",
+  "runner": "paperpaper886/mnist-byte-golf-bench@c3ba9f390b811a86a77c479929c320d5ca96d34e/auto/answers.py",
+  "runner_sha256": "2f56becbb86acfa3ae437d5a5c030c35f50bb4c685eaa9e7938f1c79351ba322",
+  "comparison_train_count": 512,
+  "comparison_seed": 20261229,
+  "selection": "lossless compression only; no test images, predictions or labels used to choose among local variants"
+}

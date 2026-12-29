@@ -1,0 +1,21 @@
+{
+  "program": "digit.py.gz",
+  "bytes": 649,
+  "sha256": "8bdefc34d584567e19d1c927888aed388850c01e65fce69faa51edd7cf8aa121",
+  "source_bytes": 1498,
+  "test": {
+    "correct": 9901,
+    "total": 10000,
+    "invalid": 0,
+    "accuracy": 0.9901,
+    "predictions_sha256": "30d92852b8365056cbf063e1d746f6c900ce8c3a8cf296f22eee537a44f2237e",
+    "matches_upstream_prediction_hash": true
+  },
+  "differences_from_public_694": 0,
+  "python": "3.12.14",
+  "pytorch": "2.8.0+cpu",
+  "numpy": "2.3.5",
+  "workers": 4,
+  "runner_output": "test 10000 29 s",
+  "frozen_commit": "8bc5df8"
+}
