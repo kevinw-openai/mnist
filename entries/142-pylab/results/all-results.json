@@ -1,0 +1,132 @@
+{
+  "program": "digit.py",
+  "program_sha256": "3a995b9ae2735354d72a45aaec75fae53731b998cf942a65d10c1f7b8bad2750",
+  "numpy_sha256": "858cbf343cc44b509c379720b2f63c4774ebd3b8efa851079412fbb30f8317ac",
+  "interpreter": "3.12.14",
+  "numpy": "2.0.2",
+  "matplotlib": "3.10.8",
+  "runner": "paperpaper886/mnist-byte-golf-bench@c3ba9f390b811a86a77c479929c320d5ca96d34e/auto/answers.py",
+  "runner_sha256": "2f56becbb86acfa3ae437d5a5c030c35f50bb4c685eaa9e7938f1c79351ba322",
+  "identical_answers": 310000,
+  "scores": {
+    "test": {
+      "total": 10000,
+      "correct": 9500,
+      "invalid": 0,
+      "predictions_sha256": "3d541fc01f9569ff7ede61cb3eff5eae6b3bd37da61ac07fb4440195e56a6cee"
+    },
+    "train": {
+      "total": 60000,
+      "correct": 56487,
+      "invalid": 0,
+      "predictions_sha256": "c9c020e0c5000bd0a037debb5557613882d87a15b0ea5fec7143bb9c5cc8f1fd"
+    },
+    "shifted": {
+      "total": 40000,
+      "correct": 36651,
+      "invalid": 0,
+      "predictions_sha256": "3bc044a97af860a83f8eff187019fed0bad16fa566832a3adf5916c395481ac3"
+    },
+    "qmnist": {
+      "total": 50000,
+      "correct": 46956,
+      "invalid": 0,
+      "predictions_sha256": "0823f341a02a02882237738f295d67b53dd3007151b6648aec8a7d27f334b996"
+    },
+    "c_brightness": {
+      "total": 10000,
+      "correct": 8423,
+      "invalid": 0,
+      "predictions_sha256": "879447dc7de5e3aa7ab8ec02f00de27d35dfe55ae5cfcc1fd4ac8ad249436906"
+    },
+    "c_canny_edges": {
+      "total": 10000,
+      "correct": 7487,
+      "invalid": 0,
+      "predictions_sha256": "06063a3912fc1658c25e83a63ac5dd644dbb1022935c693dd5e814295eb14c32"
+    },
+    "c_dotted_line": {
+      "total": 10000,
+      "correct": 8178,
+      "invalid": 0,
+      "predictions_sha256": "6709d7b13a11aa98472f22c573e413e89856ade9debeed8a73ccf7c370c4ae5d"
+    },
+    "c_fog": {
+      "total": 10000,
+      "correct": 6888,
+      "invalid": 0,
+      "predictions_sha256": "691547224b3167a080ade13db7b8f6c1652cac4ab4fa1bc6837ecf0627001d65"
+    },
+    "c_glass_blur": {
+      "total": 10000,
+      "correct": 7960,
+      "invalid": 0,
+      "predictions_sha256": "b4d674e054a13c2eb5752cdc1d8bbae208c2bf52a605d2263815e42f71fe3702"
+    },
+    "c_impulse_noise": {
+      "total": 10000,
+      "correct": 5904,
+      "invalid": 0,
+      "predictions_sha256": "ecc0d5bb251c324a430b1e8ba82ecd35c3c3bc2103e63ef5a43f3de1fd98b09e"
+    },
+    "c_motion_blur": {
+      "total": 10000,
+      "correct": 6663,
+      "invalid": 0,
+      "predictions_sha256": "6a8539242e0c459bde22ab3eaa817b64140094caa942ee2828ffa5583bcb369b"
+    },
+    "c_rotate": {
+      "total": 10000,
+      "correct": 7777,
+      "invalid": 0,
+      "predictions_sha256": "1e31cb80ecb4dfc25efbdb496ff7a15601667504e760e41155650b2bfe9a02d9"
+    },
+    "c_scale": {
+      "total": 10000,
+      "correct": 7374,
+      "invalid": 0,
+      "predictions_sha256": "da3e66e230f5011913a6e26bb7d709deb55849bc247c5416f371015eaa8b08af"
+    },
+    "c_shear": {
+      "total": 10000,
+      "correct": 8908,
+      "invalid": 0,
+      "predictions_sha256": "5ee5d8af27bece5d96e7bca80128cae17d498a533a4984a06f2134d9f3deee2c"
+    },
+    "c_shot_noise": {
+      "total": 10000,
+      "correct": 8425,
+      "invalid": 0,
+      "predictions_sha256": "71b9b66958d35772f356b7fb24a76bbc9f790c46c5b1f01a05dc3434c5b8da5f"
+    },
+    "c_spatter": {
+      "total": 10000,
+      "correct": 8970,
+      "invalid": 0,
+      "predictions_sha256": "5e950324a630d1abc8ddd5099c2e6a261b4ee7866283f758d85077f1ad5b5421"
+    },
+    "c_stripe": {
+      "total": 10000,
+      "correct": 3638,
+      "invalid": 0,
+      "predictions_sha256": "e858c0cec30d58afe6308a939e72a7e8246999972eb0ccb70b2ef7c6e9018e03"
+    },
+    "c_translate": {
+      "total": 10000,
+      "correct": 3327,
+      "invalid": 0,
+      "predictions_sha256": "4f652a144fb63cb594414a3248810354045044e4a4db37de48c34e0e1b6eb55b"
+    },
+    "c_zigzag": {
+      "total": 10000,
+      "correct": 6476,
+      "invalid": 0,
+      "predictions_sha256": "5fdf50e56d4c8a9ef4e2bffa45584f8298f4e651229153c34c6f94bb2554fef0"
+    },
+    "mnistc": {
+      "correct": 106398,
+      "total": 150000,
+      "invalid": 0
+    }
+  }
+}

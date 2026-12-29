@@ -1,0 +1,25 @@
+{
+  "program": "digit.py",
+  "bytes": 142,
+  "sha256": "3a995b9ae2735354d72a45aaec75fae53731b998cf942a65d10c1f7b8bad2750",
+  "weights_hex": "3f684911634f5772612e2f5f3053264a2d666653787234741a736b6f51532b2658773b6773265373387d2a2e622571196f",
+  "quote": "\"",
+  "first_power": 11,
+  "operator": "argmin",
+  "discard": 5,
+  "development": {
+    "fit": 46984,
+    "validation": 9503,
+    "augmented": 186783,
+    "points": 1883335
+  },
+  "candidate_group": "full-pop-s5.11.-1.0.0.931.0",
+  "candidate_index": 22,
+  "runner": "paperpaper886/mnist-byte-golf-bench@c3ba9f390b811a86a77c479929c320d5ca96d34e/auto/answers.py",
+  "runner_sha256": "2f56becbb86acfa3ae437d5a5c030c35f50bb4c685eaa9e7938f1c79351ba322",
+  "numpy": {
+    "program": "compat/digit.py",
+    "bytes": 146,
+    "sha256": "858cbf343cc44b509c379720b2f63c4774ebd3b8efa851079412fbb30f8317ac"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "program": "digit.py",
+  "bytes": 142,
+  "sha256": "3a995b9ae2735354d72a45aaec75fae53731b998cf942a65d10c1f7b8bad2750",
+  "test": {
+    "total": 10000,
+    "correct": 9500,
+    "invalid": 0,
+    "predictions_sha256": "3d541fc01f9569ff7ede61cb3eff5eae6b3bd37da61ac07fb4440195e56a6cee",
+    "accuracy": 0.95
+  }
+}

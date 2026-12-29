@@ -8,6 +8,7 @@ Tiny digit classifiers for the [MNIST byte golf bench](https://paperpaper886.git
 
 | Entry | Bytes | MNIST test | QMNIST | MNIST-C | Program | Reports |
 | --- | ---: | ---: | ---: | ---: | --- | --- |
+| [142-pylab](entries/142-pylab/) | 142 | [95.00%](entries/142-pylab/results/result.json) | 93.912% | 70.932% | [digit.py](entries/142-pylab/digit.py) | [Results](entries/142-pylab/results/) |
 | [649-pytorch](entries/649-pytorch/) | 649 | [99.01%](entries/649-pytorch/results/result.json) | 98.684% | 72.927% | [digit.py.gz](entries/649-pytorch/digit.py.gz) | [Results](entries/649-pytorch/results/) |
 
 <!-- entries:end -->
